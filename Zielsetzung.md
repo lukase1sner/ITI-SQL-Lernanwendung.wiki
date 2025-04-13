@@ -1,0 +1,1 @@
+Ziel ist die experimentell-explorative Konzeption, prototypische Umsetzung und Dokumentation eines KI-basierten individuellen Lerncoaches (Personal Teaching Assistant) durch eine studentische Arbeitsgruppe. In allen Projektphasen sollen geeignete KI-Methoden und -Werkzeuge zielgerichtet angewendet und kritisch reflektiert werden.
